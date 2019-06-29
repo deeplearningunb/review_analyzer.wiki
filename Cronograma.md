@@ -12,4 +12,4 @@
 |29/05 | Coleta do dataset|
 |07/06 | Adição de dados final ao dataset|
 |27/06 | Modelos|
-|28/06 | Modelos|
+|28/06 | Modelos| Lorrany Azevedo |
