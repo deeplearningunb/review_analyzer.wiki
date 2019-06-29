@@ -1,1 +1,1 @@
-Welcome to the review_analyzer wiki!
+Bem-vindos a wiki do review_analyzer!
